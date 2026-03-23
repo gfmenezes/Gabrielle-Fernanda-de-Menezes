@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - Gabrielle Menezes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Gabrielle Fernanda Menezes</h1>
+    <p>Estudante de ADS | Em transição para área de tecnologia</p>
+
+    <button onclick="toggleTema()" class="btn-tema">🌙 Tema</button>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section id="sobre" class="card">
+    <h2>Sobre mim</h2>
+    <p>
+        Sou estudante de Análise e Desenvolvimento de Sistemas, iniciando minha trajetória na área de programação.
+        Tenho experiência administrativa, sendo organizada, responsável e focada em aprender novas tecnologias.
+    </p>
+</section>
+
+<section id="formacao" class="card">
+    <h2>Formação</h2>
+    <ul>
+        <li>Ensino Médio Completo (2018)</li>
+        <li>Cursando Análise e Desenvolvimento de Sistemas</li>
+        <li>Inglês Básico</li>
+        <li>Pacote Office (Word, Excel e PowerPoint)</li>
+    </ul>
+</section>
+
+<section id="portfolio" class="card">
+    <h2>Portfólio</h2>
+
+    <div class="projeto">
+        <h3>Projetos em desenvolvimento</h3>
+        <p>Atualmente estou desenvolvendo meus primeiros projetos na área de programação.</p>
+    </div>
+
+    <a class="btn" href="https://github.com/gfmenezes" target="_blank">
+        Ver meu GitHub
+    </a>
+</section>
+
+<section id="contato" class="card">
+    <h2>Contato</h2>
+
+    <form id="formContato">
+        <input type="text" id="nome" placeholder="Seu nome">
+        <input type="email" id="email" placeholder="Seu email">
+        <textarea id="mensagem" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar mensagem</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
